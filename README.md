@@ -2,6 +2,12 @@
 
 Public media and promotional assets for [Peekturn](https://github.com/Wake-C/peekturn), served via [jsDelivr CDN](https://www.jsdelivr.com/).
 
+## v2.10.3 Promo Video (Cat 2 Icon & Liquid Glass)
+
+| Variant | Video (MP4) | Size | Cover | Contact Sheet |
+| --- | --- | --- | --- | --- |
+| `04-cat2-story` | [peekturn-cat2-promo-story.mp4](https://cdn.jsdelivr.net/gh/Wake-C/peekturn-media@main/v2.10.3/04-cat2-story/peekturn-cat2-promo-story.mp4) | 4.70 MB | [cover.jpg](https://cdn.jsdelivr.net/gh/Wake-C/peekturn-media@main/v2.10.3/04-cat2-story/cover.jpg) | [contact-sheet.jpg](https://cdn.jsdelivr.net/gh/Wake-C/peekturn-media@main/v2.10.3/04-cat2-story/contact-sheet.jpg) |
+
 ## v2.10.0 Promo Videos
 
 | Variant | Video (MP4) | Size | Cover | Contact Sheet |
